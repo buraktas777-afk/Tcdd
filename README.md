@@ -23,18 +23,12 @@ sefer listesi açılır, sen de hemen satın alırsın.
 
 **3. Termux'u aç ve şunu yapıştır:**
 ```
-pkg update -y && pkg install -y python termux-api unzip && termux-setup-storage
+pkg update -y && pkg install -y python termux-api
 ```
-(Dosya izni sorarsa **İzin ver** de.)
 
-**4. Programı indir:** Telefonun tarayıcısında GitHub hesabına girişliyken bu linki aç,
-ZIP dosyası "İndirilenler"e iner:
-
-https://github.com/buraktas777-afk/Tcdd/archive/refs/heads/ccr-d360d626-2v27yu.zip
-
-Sonra Termux'a:
+**4. Programı indir** (repo herkese açık olmalı) — Termux'a yapıştır:
 ```
-cd ~ && unzip -o ~/storage/downloads/Tcdd-ccr-d360d626-2v27yu.zip && cd Tcdd-ccr-d360d626-2v27yu
+cd ~ && curl -fLO https://raw.githubusercontent.com/buraktas777-afk/Tcdd/ccr-d360d626-2v27yu/tcdd_takip.py
 ```
 
 **5. Çalıştır:**
@@ -61,7 +55,7 @@ Sorular gelir: nereden, nereye, tarih, saat aralığı, yolcu sayısı, sınıf.
 
 - Takip çalışırken Termux'u **kapatma**; ana ekrana dönebilir, ekranı kilitleyebilirsin.
   Program ekran kapalıyken de çalışsın diye "wake lock" alır.
-- Termux'u sonra tekrar açtığında klasöre girmek için: `cd ~/Tcdd-ccr-d360d626-2v27yu`
+- Termux'u sonra tekrar açtığında doğrudan `python tcdd_takip.py` yazman yeterli.
 - Aynı anda **birden fazla kopya çalıştırma** (istek sayısı katlanır).
 
 ## Bildirim / alarm
